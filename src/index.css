@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Lexend", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Syne", sans-serif;
+  
+  --color-obsidian: #050505;
+  --color-forest: #0A1F11;
+  --color-brutalist: #2D2D2D;
+}
+
+@layer base {
+  body {
+    @apply bg-obsidian text-white antialiased;
+  }
+}
